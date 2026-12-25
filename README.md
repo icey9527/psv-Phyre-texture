@@ -8,7 +8,9 @@
 
 ## English
 
-A viewer, exporter, and PNG importer for PSV/GXM/GXT `.dds.phyre` textures.
+A viewer, exporter, and PNG importer for PSV/GXM/GXT `.dds.phyre` textures (**PhyreEngine**), built and tested for **Super Heroine Chronicle** (*超ヒロイン戦記* / 超级女主角战记).
+
+> Related tool (PS3): [ps3-Phyre-texture](https://github.com/icey9527/ps3-Phyre-texture)
 
 ### Scope
 
@@ -52,14 +54,7 @@ psv-Phyre-texture.exe import <phyre-dir> <png-dir> <patched-phyre-out-dir>
 psv-Phyre-texture.exe selftest <sample_formats.txt>
 ```
 
-### Build & Publish
-
-```powershell
-dotnet build .\psv-Phyre-texture.csproj -c Release
-dotnet publish .\psv-Phyre-texture.csproj -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o .\publish
-```
-
-Output: `publish\psv-Phyre-texture.exe` (framework-dependent single-file build; requires .NET 8 Runtime).
+*(Note: The release is a framework-dependent single-file build and requires .NET 8 Runtime.)*
 
 ---
 
@@ -67,7 +62,9 @@ Output: `publish\psv-Phyre-texture.exe` (framework-dependent single-file build; 
 
 ## 中文
 
-PSV/GXM/GXT `.dds.phyre` 纹理查看、导出、PNG 导入工具。
+PSV/GXM/GXT `.dds.phyre` 纹理（**PhyreEngine**）查看、导出、PNG 导入工具，适配并验证于 **《超级女主角战记》**（**Super Heroine Chronicle** / **超ヒロイン戦記**）。
+
+> 姊妹项目（PS3 版）：[ps3-Phyre-texture](https://github.com/icey9527/ps3-Phyre-texture)
 
 ### 当前范围
 
@@ -111,11 +108,4 @@ psv-Phyre-texture.exe import <phyre-dir> <png-dir> <patched-phyre-out-dir>
 psv-Phyre-texture.exe selftest <sample_formats.txt>
 ```
 
-### 构建与发布
-
-```powershell
-dotnet build .\psv-Phyre-texture.csproj -c Release
-dotnet publish .\psv-Phyre-texture.csproj -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true -o .\publish
-```
-
-输出：`publish\psv-Phyre-texture.exe`（framework-dependent 单文件，不包含 .NET Runtime）。
+*(注：发行版为 framework-dependent 单文件，不包含 .NET Runtime，需本机已安装 .NET 8 Runtime。)*
