@@ -54,8 +54,6 @@ psv-Phyre-texture.exe import <phyre-dir> <png-dir> <patched-phyre-out-dir>
 psv-Phyre-texture.exe selftest <sample_formats.txt>
 ```
 
-*(Note: The release is a framework-dependent single-file build and requires .NET 8 Runtime.)*
-
 ---
 
 <a id="中文"></a>
@@ -108,4 +106,4 @@ psv-Phyre-texture.exe import <phyre-dir> <png-dir> <patched-phyre-out-dir>
 psv-Phyre-texture.exe selftest <sample_formats.txt>
 ```
 
-*(注：发行版为 framework-dependent 单文件，不包含 .NET Runtime，需本机已安装 .NET 8 Runtime。)*
+
